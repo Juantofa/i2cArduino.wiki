@@ -1,6 +1,6 @@
 # Diagrama de Actividades
 
-![Conexión](https://i.ibb.co/W6ghZ9s/imagen-2021-10-20-204220.png)
+![activity](https://i.ibb.co/0YQBwq4/Activity-diagram.png)
 
 # Conexión
 
