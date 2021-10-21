@@ -1,5 +1,5 @@
 **Código del Master**
-```
+```C++
 #include <Wire.h>
 
 int led=13;
