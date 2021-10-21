@@ -1,5 +1,5 @@
 **Código del Master**
-
+```
 #include <Wire.h>
 
 int led=13;
@@ -28,7 +28,7 @@ void receiveEvent(int howMany)
   
 }
 
-
+```
 
 
 ## **Código del Slave**
